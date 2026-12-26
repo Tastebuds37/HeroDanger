@@ -44,7 +44,7 @@ func _process(delta: float) -> void:
 	queue_redraw()
 
 
-func _unhandled_input(event: void) -> void:
+func _unhandled_input(event: InputEvent) -> void:
 	if game_over and event.is_action_pressed("ui_accept"):
 		get_tree().reload_current_scene()
 
